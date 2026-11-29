@@ -10,3 +10,4 @@ backups
 staticfiles
 .work_finance
 *.docx
+.hypothesis
